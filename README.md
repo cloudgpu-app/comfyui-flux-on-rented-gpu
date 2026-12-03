@@ -2,7 +2,7 @@
 
 Set up ComfyUI with the FLUX.1 [schnell] all-in-one FP8 checkpoint on any Linux GPU box (a rented cloud GPU, a workstation, or a lab server), check that the card has enough VRAM, and generate images from a script through ComfyUI's HTTP API.
 
-If you do not have a GPU, you can rent one on [CloudGPU](https://cloudgpu.app/rent-gpu-for-comfyui?utm_source=github&utm_medium=github&utm_campaign=v4) — there is also a ready [ComfyUI template](https://cloudgpu.app/templates/comfyui?utm_source=github&utm_medium=github&utm_campaign=v4). Billing is per-minute or hourly depending on the configuration; see [pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4). Availability is shown on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4). The scripts themselves work on any Linux machine with an NVIDIA GPU.
+If you do not have a GPU, you can rent one on [CloudGPU](https://cloudgpu.app/rent-gpu-for-comfyui?utm_source=github&utm_medium=github&utm_campaign=v4) — there is also a ready [ComfyUI template](https://cloudgpu.app/templates/comfyui?utm_source=github&utm_medium=github&utm_campaign=v4). Billing is per-minute (1-minute minimum, stops when destroyed); see [pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4). Availability is shown on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4). The scripts themselves work on any Linux machine with an NVIDIA GPU.
 
 > Maintained by the CloudGPU team. Issues and PRs welcome.
 
@@ -67,6 +67,7 @@ If you see `torch.OutOfMemoryError` / `CUDA out of memory`:
 
 ## Related
 
+- [CloudGPU GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) (estimate weights, KV cache, and overhead for 100 open-weight LLMs)
 - [Rent a GPU for ComfyUI](https://cloudgpu.app/rent-gpu-for-comfyui?utm_source=github&utm_medium=github&utm_campaign=v4)
 - [RTX 4090 rental page](https://cloudgpu.app/rent-rtx-4090?utm_source=github&utm_medium=github&utm_campaign=v4)
 - [More CloudGPU examples](https://github.com/cloudgpu-app/cloudgpu-examples)
